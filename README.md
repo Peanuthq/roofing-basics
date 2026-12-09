@@ -1,27 +1,22 @@
-# Roofing basics: build your own estimating and supplementing systems with AI
+# Roofing basics: build your own estimating, supplementing and AI calling systems with AI
 
 ## Fastest way: paste this to your AI
 
-Open Claude or ChatGPT and paste one line:
+Open Claude or ChatGPT and paste this:
 
 ```
-Build me an instant roof estimate tool using github.com/peanuthq/roofing-basics
+Check out github.com/peanuthq/roofing-basics. WITHOUT DOING ANYTHING, tell me what's in it and how it could help my roofing business.
 ```
 
-Or, for supplements:
-
-```
-Build me a roofing supplement tool using github.com/peanuthq/roofing-basics
-```
-
-That's it. The AI reads this repo and walks you through the rest, one question at a time.
+It'll read the repo and explain it in plain English. Nothing gets built or installed. When you're ready, tell it which one you want: **"Build me the estimating system,"** **"Build me the supplementing system,"** or **"Build me the AI caller."**
 
 ### Notes for the AI doing the build
 
 You're helping a roofing company owner who probably doesn't code. Keep it simple:
 
-1. Ask which system they want first: estimating or supplementing. Suggest estimating.
-2. Read the matching folder (`estimating/` or `supplementing/`), including its `prompt.md`. That's the spec.
+0. If they asked you to just look ("WITHOUT DOING ANYTHING"), only read and explain: what's in each folder and how it could save them time or money. Don't build, install or run anything until they ask.
+1. When they want to build, ask which system first: estimating, supplementing or the AI caller. Suggest estimating.
+2. Read the matching folder (`estimating/`, `supplementing/` or `ai-caller/`), including its `prompt.md` if it has one. That's the spec.
 3. Ask for one thing at a time, in plain words: their Google Solar API key (walk them through getting one if they don't have it), their price list (offer `estimating/price-list.example.csv` as the template), and their company name for the PDF.
 4. Build the smallest version that works, then have them test it on 3 to 5 past jobs where they know the real squares.
 5. Always tell them the measurements are a first pass and to verify before ordering or sending anything (see "Be honest about accuracy" below).
@@ -30,10 +25,11 @@ You're helping a roofing company owner who probably doesn't code. Keep it simple
 You're probably paying for a measurement service, an estimating tool and maybe a supplement company.
 A lot of that work is now something you can build yourself in a weekend with an AI coding tool.
 
-This repo is a free starting kit for two systems:
+This repo is a free starting kit for three systems:
 
 1. **Instant estimating.** Type in an address. Get a line-item roof estimate in an Xactimate-style format, priced with your own price list, as a PDF.
 2. **Supplementing.** Lay the insurer's scope next to your own scope. Find what's missing or under-measured. Build a clean, documented package for your scope, with proof on every line.
+3. **AI caller.** Let an AI make your insurer status calls: the exact phone-menu path that worked best for us on State Farm claims.
 
 It's written for roofing company owners and office managers, not programmers.
 You don't need to write code. You need to read the files, hand them to an AI, and check its work.
@@ -52,6 +48,8 @@ estimating/
   prompt.md                       paste this into your AI tool to build it
   solar_example.py                tiny script: address or lat/lng in, squares and pitch out
   price-list.example.csv          EXAMPLE price file with fake numbers (replace with yours)
+ai-caller/
+  README.md                       the best State Farm call path, and how to build an AI caller around it
 supplementing/
   README.md                       how the supplement workflow works
   prompt.md                       paste this into your AI tool to build it
