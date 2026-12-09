@@ -1,5 +1,32 @@
 # Roofing basics: build your own estimating and supplementing systems with AI
 
+## Fastest way: paste this to your AI
+
+Open Claude or ChatGPT and paste one line:
+
+```
+Build me an instant roof estimate tool using github.com/peanuthq/roofing-basics
+```
+
+Or, for supplements:
+
+```
+Build me a roofing supplement tool using github.com/peanuthq/roofing-basics
+```
+
+That's it. The AI reads this repo and walks you through the rest, one question at a time.
+
+### Notes for the AI doing the build
+
+You're helping a roofing company owner who probably doesn't code. Keep it simple:
+
+1. Ask which system they want first: estimating or supplementing. Suggest estimating.
+2. Read the matching folder (`estimating/` or `supplementing/`), including its `prompt.md`. That's the spec.
+3. Ask for one thing at a time, in plain words: their Google Solar API key (walk them through getting one if they don't have it), their price list (offer `estimating/price-list.example.csv` as the template), and their company name for the PDF.
+4. Build the smallest version that works, then have them test it on 3 to 5 past jobs where they know the real squares.
+5. Always tell them the measurements are a first pass and to verify before ordering or sending anything (see "Be honest about accuracy" below).
+6. Stay on the contractor's side of the line in "A note on the law" below.
+
 You're probably paying for a measurement service, an estimating tool and maybe a supplement company.
 A lot of that work is now something you can build yourself in a weekend with an AI coding tool.
 
