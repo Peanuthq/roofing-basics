@@ -1,0 +1,21 @@
+# EXAMPLE VALUES ONLY. These prices are fake round numbers to show the file's shape.
+# They are NOT real prices and NOT from any Xactimate price list. Replace every one with your own.
+# code: your own short code. category: groups lines on the PDF. unit: SQ, SF, LF, EA.
+# material_share: 0 = all labor, 1 = all material (sales tax applies to the material share).
+code,category,description,unit,unit_price,material_share
+TEAROFF,Roofing,Tear off composition shingles,SQ,100.00,0
+TEAROFF-ADDL,Roofing,Tear off additional layer of composition shingles,SQ,50.00,0
+SHINGLE-LAM,Roofing,Laminated comp. shingle roofing - w/out felt,SQ,300.00,0.5
+FELT-SYN,Roofing,Synthetic underlayment,SQ,50.00,0.5
+ICE-WATER,Roofing,Ice and water barrier,SF,2.00,0.5
+STARTER,Roofing,Asphalt starter - universal starter course,LF,3.00,0.5
+DRIP,Roofing,Drip edge,LF,5.00,0.5
+CAP,Roofing,Hip / ridge cap - composition shingles,LF,10.00,0.5
+VALLEY,Roofing,Valley metal,LF,10.00,0.5
+STEP-FLASH,Roofing,Step flashing,LF,10.00,0.5
+PIPE-JACK,Roofing,Flashing - pipe jack,EA,100.00,0.5
+STEEP-7-9,Roofing,Additional charge for steep roof - 7/12 to 9/12 slope,SQ,50.00,0
+STEEP-10-12,Roofing,Additional charge for steep roof - 10/12 to 12/12 slope,SQ,100.00,0
+HIGH,Roofing,Additional charge for high roof (2 stories or greater),SQ,50.00,0
+DUMPSTER,General,Dumpster load / haul-off,EA,500.00,0
+PERMIT,General,Permits and fees (actual fee),EA,0.00,0
